@@ -1,0 +1,11 @@
+agents:
+  - name: research_agent
+    task: "Find 3 startup ideas in AI"
+
+  - name: writer_agent
+    task: "Write a LinkedIn post using research"
+    depends_on: research_agent
+
+  - name: reviewer_agent
+    task: "Review the post and suggest improvements"
+    depends_on: writer_agent

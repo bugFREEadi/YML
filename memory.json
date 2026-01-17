@@ -1,0 +1,302 @@
+{
+  "market_researcher": {
+    "insights": [
+      "[MOCK RESPONSE from gpt-3.5-turbo-simulated]"
+    ],
+    "numbers": [],
+    "keywords": [],
+    "decisions": []
+  },
+  "pricing_strategist": {
+    "insights": [
+      "[MOCK RESPONSE from gpt-3.5-turbo-simulated]"
+    ],
+    "numbers": [],
+    "keywords": [],
+    "decisions": []
+  },
+  "trend_analyst": {
+    "insights": [
+      "[MOCK RESPONSE from gpt-3.5-turbo-simulated]"
+    ],
+    "numbers": [],
+    "keywords": [],
+    "decisions": []
+  },
+  "research_synthesizer": {
+    "insights": [
+      "[MOCK RESPONSE from gpt-3.5-turbo-simulated]"
+    ],
+    "numbers": [],
+    "keywords": [],
+    "decisions": []
+  },
+  "product_manager": {
+    "insights": [
+      "[MOCK RESPONSE from gpt-3.5-turbo-simulated]"
+    ],
+    "numbers": [],
+    "keywords": [],
+    "decisions": []
+  },
+  "ux_designer": {
+    "insights": [
+      "[MOCK RESPONSE from gpt-3.5-turbo-simulated]"
+    ],
+    "numbers": [],
+    "keywords": [],
+    "decisions": []
+  },
+  "tech_architect": {
+    "insights": [
+      "[MOCK RESPONSE from gpt-3.5-turbo-simulated]"
+    ],
+    "numbers": [],
+    "keywords": [],
+    "decisions": []
+  },
+  "product_integrator": {
+    "insights": [
+      "[MOCK RESPONSE from gpt-3.5-turbo-simulated]"
+    ],
+    "numbers": [],
+    "keywords": [],
+    "decisions": []
+  },
+  "launch_planner": {
+    "insights": [
+      "[MOCK RESPONSE from gpt-3.5-turbo-simulated]",
+      "**Role**: Go-to-Market Strategist"
+    ],
+    "numbers": [],
+    "keywords": [],
+    "decisions": []
+  },
+  "researcher": {
+    "insights": [
+      "- **Generative AI Expansion**: The use of generative AI tools, such as text and image generation models, is rapidly increasing across industries, enabling businesses to enhance creativity, automate content creation, and personalize customer experiences.",
+      "- **AI Ethics and Regulation**: As AI technologies become more pervasive, there is a growing emphasis on ethical considerations and regulatory frameworks to ensure responsible AI use, addressing concerns related to bias, privacy, and accountability.",
+      "- **AI in Automation and Efficiency**: Organizations are increasingly adopting AI-driven automation solutions to streamline operations, reduce costs, and improve efficiency, particularly in sectors like manufacturing, logistics, and customer service."
+    ],
+    "numbers": [],
+    "keywords": [
+      "ai",
+      "automation"
+    ],
+    "decisions": []
+  },
+  "a1": {
+    "insights": [],
+    "numbers": [],
+    "keywords": [
+      "ai"
+    ],
+    "decisions": []
+  },
+  "frontend": {
+    "insights": [
+      "- **Logo**: Top left corner",
+      "- **Navigation Menu**: Horizontal menu with links to Home, About, Services, Blog, Contact",
+      "- **Search Bar**: Top right corner",
+      "- **User Icon**: Next to the search bar for user profile access",
+      "- **Background Image**: Full-width image with overlay",
+      "- **Main Headline**: Large, bold text centered (e.g., \"Welcome to Our Service\")",
+      "- **Subheadline**: Smaller text below the headline (e.g., \"Your satisfaction is our priority\")",
+      "- **Call-to-Action Button**: Prominent button (e.g., \"Get Started\")",
+      "- **Three Columns**: Each column highlights a feature with an icon, title, and short description",
+      "- **Responsive Design**: Stacks vertically on smaller screens",
+      "- **Image on One Side**: A relevant image or video",
+      "- **Text on the Other Side**: Brief description of the company/mission",
+      "- **Carousel Slider**: Rotating testimonials from users",
+      "- **User Photos**: Small circular images of users next to their testimonials",
+      "- **Grid Layout**: Display recent blog posts with images, titles, and short excerpts",
+      "- **Read More Button**: Below each post",
+      "- **Contact Form**: Fields for name, email, message, and a submit button",
+      "- **Map Integration**: Small embedded map showing the location",
+      "- **Quick Links**: Links to Privacy Policy, Terms of Service, etc.",
+      "- **Social Media Icons**: Links to social media profiles",
+      "- **Copyright Notice**: Small text at the bottom",
+      "- **Primary Color**: #3498db (Blue)",
+      "- **Secondary Color**: #2ecc71 (Green)",
+      "- **Background Color**: #ecf0f1 (Light Gray)",
+      "- **Text Color**: #2c3e50 (Dark Gray)",
+      "- **Headings**: Montserrat, Bold",
+      "- **Body Text**: Open Sans, Regular",
+      "- Ensure the layout is mobile-responsive.",
+      "- Use consistent spacing and padding for a clean look.",
+      "- Consider accessibility standards for color contrast and font sizes.",
+      "This layout aims to provide a user-friendly experience while effectively showcasing the content."
+    ],
+    "numbers": [],
+    "keywords": [
+      "ai"
+    ],
+    "decisions": []
+  },
+  "backend": {
+    "insights": [
+      "---",
+      "- **Endpoint:** `POST /users`",
+      "- **Description:** Creates a new user in the system.",
+      "- **Request Body:**",
+      "- **Response:**",
+      "- **201 Created**",
+      "- **400 Bad Request** (if validation fails)",
+      "- **Endpoint:** `GET /users/{id}`",
+      "- **Description:** Retrieves user details by user ID.",
+      "- **200 OK**",
+      "- **404 Not Found** (if user does not exist)",
+      "- **Endpoint:** `PUT /users/{id}`",
+      "- **Description:** Updates user information.",
+      "- **Endpoint:** `DELETE /users/{id}`",
+      "- **Description:** Deletes a user from the system.",
+      "- **204 No Content** (on successful deletion)",
+      "- **Endpoint:** `GET /users`",
+      "- **Description:** Retrieves a list of users.",
+      "- **Query Parameters:**",
+      "- `page` (optional, integer): Page number for pagination.",
+      "- `limit` (optional, integer): Number of users per page.",
+      "- **Method:** Bearer Token",
+      "- **Description:** All endpoints require a valid JWT token in the Authorization header.",
+      "- Standardized error responses with appropriate HTTP status codes and messages.",
+      "- Example error response:",
+      "- Limit to 100 requests per minute per user.",
+      "- API documentation will be provided using Swagger/OpenAPI for easy reference and testing."
+    ],
+    "numbers": [],
+    "keywords": [
+      "ai"
+    ],
+    "decisions": []
+  },
+  "reviewer": {
+    "insights": [
+      "- Search Bar: Top right corner",
+      "- User Icon: Next to the search bar",
+      "- Background Image: Full-width with overlay",
+      "- Main Headline: Large, bold text centered (e.g., \"Welcome to Our Service\")",
+      "- Subheadline: Smaller text below (e.g., \"Your satisfaction is our priority\")",
+      "- Call-to-Action Button: Prominent (e.g., \"Get Started\")",
+      "- Three Columns: Each highlighting a feature with an icon, title, and description",
+      "- Responsive Design: Stacks vertically on smaller screens",
+      "- Image on One Side: Relevant image or video",
+      "- Text on the Other Side: Brief company/mission description",
+      "- Carousel Slider: Rotating testimonials",
+      "- User Photos: Circular images next to testimonials",
+      "- Grid Layout: Recent blog posts with images, titles, and excerpts",
+      "- Read More Button: Below each post",
+      "- Contact Form: Fields for name, email, message, and submit button",
+      "- Map Integration: Embedded map showing location",
+      "- Quick Links: Privacy Policy, Terms of Service, etc.",
+      "- Social Media Icons: Links to profiles",
+      "- Copyright Notice: Small text at the bottom",
+      "- Primary Color: #3498db (Blue)",
+      "- Secondary Color: #2ecc71 (Green)",
+      "- Background Color: #ecf0f1 (Light Gray)",
+      "- Text Color: #2c3e50 (Dark Gray)",
+      "- Headings: Montserrat, Bold",
+      "- Body Text: Open Sans, Regular",
+      "- Ensure mobile responsiveness.",
+      "- Maintain consistent spacing and padding.",
+      "- Adhere to accessibility standards for color contrast and font sizes.",
+      "---",
+      "- **Endpoint:** `POST /users`",
+      "- **Request Body:**",
+      "- **Response:**",
+      "- **201 Created**",
+      "- **400 Bad Request** (if validation fails)",
+      "- **Endpoint:** `GET /users/{id}`",
+      "- **200 OK**",
+      "- **404 Not Found** (if user does not exist)",
+      "- **Endpoint:** `PUT /users/{id}`",
+      "- **Endpoint:** `DELETE /users/{id}`",
+      "- **204 No Content** (on successful deletion)",
+      "- **Endpoint:** `GET /users`",
+      "- **Query Parameters:**",
+      "- `page` (optional, integer): Page number for pagination.",
+      "- `limit` (optional, integer): Number of users per page.",
+      "- **Method:** Bearer Token",
+      "- **Description:** All endpoints require a valid JWT token in the Authorization header.",
+      "- Standardized error responses with appropriate HTTP status codes and messages.",
+      "- Example error response:",
+      "- Limit to 100 requests per minute per user.",
+      "- API documentation will be provided using Swagger/OpenAPI for easy reference and testing."
+    ],
+    "numbers": [],
+    "keywords": [
+      "ai"
+    ],
+    "decisions": []
+  },
+  "idea_gen": {
+    "insights": [
+      "---",
+      "**Visual Elements:** Bright, colorful animation with imaginative alien worlds and creatures. A whimsical soundtrack that complements the light-hearted tone of the story."
+    ],
+    "numbers": [],
+    "keywords": [
+      "ai"
+    ],
+    "decisions": []
+  },
+  "script_writer": {
+    "insights": [
+      "In the not-so-distant future, humanity takes its boldest step yet...",
+      "**[Text on screen: \"Journey to the Unknown: The First Human Colony on Mars - Coming Soon\"]**"
+    ],
+    "numbers": [],
+    "keywords": [
+      "ai"
+    ],
+    "decisions": []
+  },
+  "data": {
+    "insights": [],
+    "numbers": [],
+    "keywords": [
+      "ai"
+    ],
+    "decisions": []
+  },
+  "tech": {
+    "insights": [
+      "[MOCK RESPONSE from mock-fallback]"
+    ],
+    "numbers": [],
+    "keywords": [],
+    "decisions": []
+  },
+  "market": {
+    "insights": [],
+    "numbers": [],
+    "keywords": [
+      "ai"
+    ],
+    "decisions": []
+  },
+  "strategy": {
+    "insights": [
+      "[MOCK RESPONSE from mock-fallback]"
+    ],
+    "numbers": [],
+    "keywords": [],
+    "decisions": []
+  },
+  "analyst": {
+    "insights": [],
+    "numbers": [],
+    "keywords": [
+      "ai"
+    ],
+    "decisions": []
+  },
+  "root": {
+    "insights": [],
+    "numbers": [],
+    "keywords": [
+      "ai",
+      "automation"
+    ],
+    "decisions": []
+  }
+}
